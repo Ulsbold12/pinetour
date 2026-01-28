@@ -489,7 +489,9 @@
   position: relative;
 }
 .price1:hover {
-  box-shadow: 8px 8px 0px 0px #29728b40, -8px -8px 0px 0px #1f7eaa75;
+  box-shadow:
+    8px 8px 0px 0px #29728b40,
+    -8px -8px 0px 0px #1f7eaa75;
 }
 
 .budget {
@@ -610,10 +612,7 @@ button {
   background-color: black;
   color: white;
 }
-/* button:hover {
-  background-color: black;
-  color: white;
-} */
+
 .selecter2 {
   width: 336px;
   height: 48px;
